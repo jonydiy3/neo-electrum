@@ -15,7 +15,7 @@ Neo Electrum is a desktop wallet for the NEO blockchain. This repository include
   <img src="./design/_Dark/2.0-Home-Dark.jpg" alt="Neo Electrum wallet screenshot" width="900">
 </p>
 
-## What It Includes
+## Core Surface
 
 - wallet creation, import, export, and encrypted key handling
 - NEO, GAS, and token balance management
@@ -23,7 +23,7 @@ Neo Electrum is a desktop wallet for the NEO blockchain. This repository include
 - Ledger login support
 - desktop builds for Windows, Linux, and macOS
 
-## Project Layout
+## Inside The Repo
 
 ```text
 app/          wallet interface, screens, reducers, actions
@@ -33,27 +33,27 @@ design/       product screens and visual references
 scripts/      release and build helper scripts
 ```
 
-## Requirements
+## Runtime Base
 
 - Node.js
 - Yarn
 - native build support for `node-hid` on your OS
 
-## Development
+## Dev Boot
 
 ```bash
 yarn install
 yarn dev
 ```
 
-## Production Build
+## Ship Build
 
 ```bash
 yarn assets
 yarn start
 ```
 
-## Useful Commands
+## Fast Commands
 
 ```bash
 yarn test
