@@ -11,10 +11,6 @@ Neo Electrum is a desktop wallet for the NEO blockchain. This repository include
   <img src="./build/icons/512.png" alt="Neo Electrum logo" width="120">
 </p>
 
-<p align="center">
-  <img src="./design/_Dark/2.0-Home-Dark.jpg" alt="Neo Electrum wallet screenshot" width="900">
-</p>
-
 ## Core Surface
 
 - wallet creation, import, export, and encrypted key handling
